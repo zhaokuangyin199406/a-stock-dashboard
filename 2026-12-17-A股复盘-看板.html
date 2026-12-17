@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股复盘看板 · 2026-12-17</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:#0a0e17;color:#c9d1d9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;line-height:1.7;padding:12px 10px 40px}
+.wrap{max-width:420px;margin:0 auto}
+.hd{text-align:center;padding:14px 8px 18px}
+.hd h1{font-size:19px;color:#ffa657;font-weight:700;letter-spacing:.5px}
+.hd .sub{font-size:11px;color:#8b949e;margin-top:6px}
+.hd .badge{display:inline-block;margin-top:8px;font-size:10px;color:#8b949e;border:1px solid #21262d;border-radius:12px;padding:2px 10px}
+.card{background:#161b22;border:1px solid #21262d;border-radius:12px;padding:14px 14px 15px;margin-bottom:12px}
+.card h2{font-size:14px;color:#ffa657;font-weight:700;margin-bottom:11px;display:flex;align-items:center;gap:7px;border-bottom:1px solid #21262d;padding-bottom:9px}
+.card h2 .no{font-size:11px;color:#0a0e17;background:#ffa657;border-radius:5px;padding:1px 6px;font-weight:800}
+.up{color:#f85149!important}
+.down{color:#3fb950!important}
+.flat{color:#8b949e!important}
+.hl{color:#ffa657;font-weight:600}
+.sub{color:#8b949e}
+.kw{background:rgba(255,166,87,.13);border-left:3px solid #ffa657;padding:7px 10px;border-radius:0 6px 6px 0;margin:8px 0;color:#e3b341;line-height:1.65}
+table{width:100%;border-collapse:collapse;font-size:12px;margin:4px 0}
+th,td{padding:6px 5px;text-align:right;border-bottom:1px solid #21262d}
+th{color:#8b949e;font-weight:500;font-size:11px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:none}
+.row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px dashed #21262d;font-size:12px}
+.row:last-child{border-bottom:none}
+.row .k{color:#8b949e}
+.row .v{font-weight:600}
+.pill{display:inline-block;font-size:10px;padding:1px 7px;border-radius:10px;margin-right:5px}
+.pill.r{background:rgba(248,81,73,.12);color:#f85149}
+.pill.g{background:rgba(63,185,80,.12);color:#3fb950}
+.topic{border-left:2px solid #30363d;padding-left:9px;margin:9px 0}
+.topic .t{color:#e6edf3;font-weight:600;font-size:12px}
+.topic .d{color:#8b949e;font-size:11.5px;margin-top:2px}
+.sec{font-size:12px;color:#ffa657;font-weight:600;margin:10px 0 5px}
+.para{color:#c9d1d9;font-size:12.5px;margin:7px 0;line-height:1.75}
+.quote{background:linear-gradient(135deg,#1c2128,#161b22);border:1px solid #ffa657;border-radius:10px;padding:16px 14px;text-align:center;margin-top:6px}
+.quote .q{font-size:14px;color:#ffa657;font-weight:700;line-height:1.7}
+.quote .sig{font-size:11px;color:#8b949e;margin-top:8px}
+.note{font-size:10.5px;color:#6e7681;line-height:1.6;margin-top:8px;padding-top:8px;border-top:1px dashed #21262d}
+.ft{text-align:center;color:#484f58;font-size:10px;margin-top:18px;line-height:1.8}
+ul{margin:4px 0 4px 2px;list-style:none}
+ul li{padding:3px 0 3px 14px;position:relative;font-size:12px;color:#c9d1d9}
+ul li:before{content:"▸";position:absolute;left:0;color:#ffa657}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hd">
+  <h1>⚔️ A股每日复盘看板</h1>
+  <div class="sub">2026年12月17日（周四）· 冲高回落 · 缩量普涨 · 科技多线开花</div>
+  <div class="badge">当日收盘复盘 · 数据截至 12/17 16:14</div>
+</div>
+
+<!-- 01 指数涨跌 -->
+<div class="card">
+  <h2><span class="no">01</span>指数涨跌</h2>
+  <table>
+    <thead><tr><th>指数</th><th>收盘</th><th>涨跌幅</th><th>涨跌</th></tr></thead>
+    <tbody>
+      <tr><td>上证指数</td><td>3616.04</td><td class="down">-0.17%</td><td class="down">-6.10</td></tr>
+      <tr><td>深证成指</td><td>10813.23</td><td class="up">+0.07%</td><td class="up">+7.04</td></tr>
+      <tr><td>创业板指</td><td>2366.47</td><td class="up">+0.31%</td><td class="up">+7.26</td></tr>
+      <tr><td>科创50</td><td>1340.12</td><td class="down">-0.27%</td><td class="down">-3.67</td></tr>
+      <tr><td>北证50</td><td>829.26</td><td class="up">+0.19%</td><td class="up">+1.54</td></tr>
+      <tr><td>上证50</td><td>2772.24</td><td class="down">-0.19%</td><td class="down">-5.39</td></tr>
+      <tr><td>沪深300</td><td>3992.54</td><td class="down">-0.07%</td><td class="down">-2.66</td></tr>
+      <tr><td>中证500</td><td>6536.21</td><td class="down">-0.39%</td><td class="down">-25.91</td></tr>
+      <tr><td>中证1000</td><td>6203.24</td><td class="up">+0.17%</td><td class="up">+10.70</td></tr>
+    </tbody>
+  </table>
+  <p class="para" style="margin-top:9px">大王点评：又是<span class="hl">"指数装死、个股开花"</span>的一天。四大指数集体高开（沪指开盘3627.66），结果全天冲高回落，沪指收3616.04跌0.17%、<span class="down">终结了日线连阳</span>；科创50盘中一度冲高，尾盘翻绿收-0.27%。但你看另一头——深成指、创业板、北证50、中证1000全部翻红，<span class="up">成长和小盘明显强于权重</span>。上证50、沪深300、中证500齐绿，大块头集体趴窝。三市成交<span class="hl">1.36万亿、缩量503亿</span>，量能温和不散但也没爆。这就是典型的<span class="hl">"缩量修复行情"</span>：指数没劲，但个股赚钱效应回来了，超2700只上涨。</p>
+  <div class="note">数据源：腾讯自选股行情（时间戳 20261217 16:14）；新华财经/同花顺/每日经济新闻收评三源交叉验证，指数点位完全一致✓。两市成交13514.17亿（沪6242.71+深7271.46），沪深京三市约1.36万亿、缩量503亿，与新华财经"1.36万亿缩量503亿"、同花顺"13514.17亿"吻合✓。</div>
+</div>
+
+<!-- 02 市场情绪 -->
+<div class="card">
+  <h2><span class="no">02</span>市场情绪</h2>
+  <div class="row"><span class="k">上涨 / 下跌家数</span><span class="v"><span class="up">2726</span> / <span class="down">2615</span></span></div>
+  <div class="row"><span class="k">上涨占比</span><span class="v up">48.84%</span></div>
+  <div class="row"><span class="k">涨停 / 跌停</span><span class="v"><span class="up">50</span> / <span class="down">24</span></span></div>
+  <div class="row"><span class="k">炸板家数</span><span class="v">27 <span class="sub">(东财口径)</span></span></div>
+  <div class="row"><span class="k">最高连板</span><span class="v">首开股份 <span class="up">4板</span></span></div>
+  <div class="row"><span class="k">两市成交额</span><span class="v">1.36万亿 <span class="down">缩量503亿</span></span></div>
+  <div class="row"><span class="k">两融余额（12/16）</span><span class="v">21931.93亿 <span class="down">环比微降</span></span></div>
+  <div class="row"><span class="k">封板率（东财推算）</span><span class="v hl">约64%</span></div>
+  <p class="para" style="margin-top:10px"><span class="hl">连板梯队</span>：4板 首开股份（人形机器人+间接持股宇树+北京国资）｜3板 电科芯片（硅基模拟芯片+卫星通信+北斗）｜2板 6只：汇源通信、千里科技、思特奇、国光电器、鸣志电器、二六三｜首板约40只。"N天M板"口径另有：二六三8天6板、国光电器8天4板（端侧AI）。</p>
+  <div class="kw">核心矛盾：这是<span class="hl">"缩量普涨 + 主线扩散"</span>的组合。涨停回升到50只、上涨2726家、涨跌比明显优于前两日，赚钱效应从机器人往消费电子、网络安全、可控核聚变多点开花；但成交额缩了503亿、连板高度只有4板、2进3成功率仅约25%（4进1，推算）——说明<span class="up">是修复不是反攻，是存量资金的轮动而非增量进场</span>。普涨之后最怕的就是量能跟不上，明日若继续缩量，分化大概率回来。</div>
+  <div class="note">口径并列：涨停 50（同花顺/新华财经口径）/ 48（东财非ST池tc=48）；跌停 24（同花顺）/ 8（东财非ST池，差异源于ST股及统计口径）；炸板 27（东财ZBPool，qdate=20261217校验通过）；封板率约64%按东财48涨停/(48+27炸板)推算；2进3成功率约25%按连板梯队（昨日2板4只→今日3板1只）推算，仅供参考。上涨/下跌家数为同花顺口径，两融余额截至12/16。</div>
+</div>
+
+<!-- 03 板块异动 -->
+<div class="card">
+  <h2><span class="no">03</span>板块异动（申万一级 7涨22跌）</h2>
+  <div class="sec">📈 涨幅 TOP5</div>
+  <table>
+    <thead><tr><th>行业/方向</th><th>涨跌幅</th><th>主力资金</th></tr></thead>
+    <tbody>
+      <tr><td>动物保健Ⅱ（二级）</td><td class="up">+4.59%</td><td class="up">—</td></tr>
+      <tr><td>元件（二级）</td><td class="up">+2.40%</td><td class="up">超20亿</td></tr>
+      <tr><td>通信设备(二级)</td><td class="up">+1.77%</td><td class="up">超20亿</td></tr>
+      <tr><td>消费电子（二级）</td><td class="up">+1.68%</td><td class="up">延续强势</td></tr>
+      <tr><td>贵金属（二级）</td><td class="up">+1.57%</td><td class="up">避险</td></tr>
+    </tbody>
+  </table>
+  <p class="para"><span class="sub">逻辑：</span>通信（申万一级<span class="up">+1.53%</span>居首、主力+36.40亿）扛旗——CPO/光模块+通信设备总攻，中际旭创、广和通、光库科技吸金。消费电子延续昨日强势（国光电器、慧为智能、美格智能涨停）。元件/贵金属跟涨。<span class="hl">一级行业里通信、综合、电子、计算机四朵红花，全是科技；二级的动保、贵金属是防御和涨价支线。</span></p>
+  <div class="sec">📉 跌幅 TOP5</div>
+  <table>
+    <thead><tr><th>行业/方向</th><th>涨跌幅</th><th>主力资金</th></tr></thead>
+    <tbody>
+      <tr><td>渔业（二级）</td><td class="down">-2.19%</td><td class="down">—</td></tr>
+      <tr><td>调味发酵品Ⅱ</td><td class="down">-1.80%</td><td class="down">消费弱</td></tr>
+      <tr><td>饮料乳品（二级）</td><td class="down">-1.74%</td><td class="down">流出</td></tr>
+      <tr><td>焦炭Ⅱ（二级）</td><td class="down">-1.65%</td><td class="down">—</td></tr>
+      <tr><td>商用车（二级）</td><td class="down">-1.43%</td><td class="down">—</td></tr>
+    </tbody>
+  </table>
+  <p class="para"><span class="sub">逻辑：</span>申万一级跌幅榜由<span class="down">传媒-0.91%、公用事业-0.82%</span>领衔（主力分别-15.49亿、-6.86亿）——传媒杀跌、电力等防御高股息回吐，与昨日避险抱团熄火一脉相承。二级细分里渔业、调味品、乳品等大消费持续弱势。<span class="hl">钱在从"红利防御+消费"搬到"科技成长"，高低切换的方向非常清楚。</span></p>
+  <div class="note">涨跌幅口径：申万一级行业（证券时报数据宝：7涨22跌，通信+1.53%/综合+1.37%/电子+0.48%/计算机+0.32%居前，传媒-0.91%/公用事业-0.82%居后）；二级细分（动物保健+4.59%/元件+2.40%/通信设备+1.77%/消费电子+1.68%/贵金属+1.57%，渔业-2.19%/调味发酵品-1.80%/饮料乳品-1.74%/焦炭-1.65%/商用车-1.43%）来自同花顺行业口径，已标注级别勿混用。资金为数据宝申万口径。</div>
+</div>
+
+<!-- 04 热门涨停题材 -->
+<div class="card">
+  <h2><span class="no">04</span>热门涨停题材</h2>
+  <table>
+    <thead><tr><th>题材</th><th>代表个股</th><th>催化</th></tr></thead>
+    <tbody>
+      <tr><td>人形机器人</td><td>首开股份4板、鸣志电器2板</td><td class="up">国标发布</td></tr>
+      <tr><td>网络安全</td><td>二六三8天6板、电科网安、太极股份</td><td class="up">量子催化</td></tr>
+      <tr><td>消费电子</td><td>国光电器8天4板、慧为智能30CM</td><td class="up">端侧AI</td></tr>
+      <tr><td>可控核聚变</td><td>百利电气、兰石重装</td><td class="up">题材轮动</td></tr>
+      <tr><td>芯片/卫星</td><td>电科芯片3板、汇源通信2板</td><td class="up">中美合作</td></tr>
+    </tbody>
+  </table>
+  <div class="topic">
+    <div class="t">🤖 人形机器人——当日最强主线，连板梯队最完整</div>
+    <div class="d">首开股份4连板、鸣志电器2连板，秦安股份、北特科技、鹿山新材、襄阳轴承、金杨精密批量涨停。政策端重磅催化：市场监管总局（国家标准委）批准发布《机器人产品标识码》（GB/T 48541—2026）国家标准，2027年2月1日起实施，以"一机一码"赋予机器人数字身份。主线从执行器向零部件持续扩散。</div>
+  </div>
+  <div class="topic">
+    <div class="t">🛡️ 网络安全 + 消费电子——科技双支线共振</div>
+    <div class="d">网络安全震荡反弹：二六三8天6板，中安科、太极股份、电科网安涨停，绿盟科技、盛邦安全涨超10%——量子计算安全威胁催生存量密码升级需求。消费电子延续强势第二日：国光电器8天4板、慧为智能30CM涨停、惠威科技、美格智能涨停。两条支线与机器人一起，构成科技内部的多点轮动。</div>
+  </div>
+  <div class="kw">大王观察：今天涨停50家，比昨天多了18家，最让我高兴的不是数量，是<span class="hl">结构——机器人、网安、消费电子、核聚变四条线各有龙头、各有梯队</span>，不再是单吊一条主线。机器人有国标政策背书、消费电子连走两天，这两个是真有持续性的；网安是量子催化的新支线，核聚变属于题材轮动、快进快出。但也要泼盆冷水：2进3成功率才25%、最高板仅4板，<span class="up">说明接力资金还是怂，追高位连板仍是高风险活儿</span>。跟主线做低位补涨，比追高标稳当。</div>
+</div>
+
+<!-- 05 行业资金流向 -->
+<div class="card">
+  <h2><span class="no">05</span>行业资金流向</h2>
+  <p class="para" style="margin-top:2px">全市场主力资金<span class="down">净流出18.52亿</span>，<span class="hl">9个行业净流入 / 22个净流出</span>——钱没跑，只是高度集中往科技搬。</p>
+  <div class="sec">💰 净流入 TOP5</div>
+  <table>
+    <thead><tr><th>行业</th><th>主力净额</th><th>代表个股</th></tr></thead>
+    <tbody>
+      <tr><td>通信</td><td class="up">+36.40亿</td><td>中际旭创+6.69</td></tr>
+      <tr><td>电子</td><td class="up">+23.44亿</td><td>瑞芯微+16.20</td></tr>
+      <tr><td>综合</td><td class="up">+0.22亿</td><td>东阳光+0.60</td></tr>
+      <tr><td>计算机</td><td class="up">小幅流入</td><td class="sub">口径见注</td></tr>
+      <tr><td>其余净流入行业</td><td class="up">小额</td><td class="sub">共9个</td></tr>
+    </tbody>
+  </table>
+  <div class="sec">💸 净流出 TOP5</div>
+  <table>
+    <thead><tr><th>行业</th><th>主力净额</th><th>备注</th></tr></thead>
+    <tbody>
+      <tr><td>传媒</td><td class="down">-15.49亿</td><td>流出首位</td></tr>
+      <tr><td>计算机</td><td class="down">-11.83亿</td><td>另一口径</td></tr>
+      <tr><td>电力设备</td><td class="down">-11.55亿</td><td>宁德时代-2.24</td></tr>
+      <tr><td>非银金融</td><td class="down">-9.18亿</td><td>东方财富-4.78</td></tr>
+      <tr><td>公用事业</td><td class="down">-6.86亿</td><td>长江电力-2.82</td></tr>
+    </tbody>
+  </table>
+  <p class="para">个股主力净流入前三：<span class="up">瑞芯微+16.20亿</span>、<span class="up">东山精密+13.64亿</span>、<span class="up">中际旭创+6.69亿</span>——<span class="hl">清一色电子/通信，AI硬件吸金王</span>。净流出：拓荆科技<span class="down">-5.21亿</span>、东方财富<span class="down">-4.78亿</span>、华虹宏力<span class="down">-4.26亿</span>。分板块：创业板主力净流入2.51亿，科创板净流出18.41亿、沪深300成份净流出16.94亿。</p>
+  <div class="note">口径并列（差异不强行统一）：证券时报数据宝（申万口径）通信+36.40/电子+23.44/综合+0.22亿，传媒-15.49/电力设备-11.55/非银-9.18/公用事业-6.86亿；爱问财结构化口径通信+36.51/电子+17.25亿，传媒-17.25/计算机-11.83/电力-7.18亿。计算机在两口径方向相反，已并列明示。主口径采用数据宝。科创板/沪深300分项来自数据宝。</div>
+</div>
+
+<!-- 06 重大消息面 -->
+<div class="card">
+  <h2><span class="no">06</span>重大消息面</h2>
+  <div class="topic">
+    <div class="t">① 央行净投放2090亿 · 隔夜逆回购呵护流动性</div>
+    <div class="d">12月17日央行以固定利率、数量招标方式开展2625亿元隔夜逆回购操作，操作利率1.25%，全额满足一级交易商需求；当日535亿元到期，<span class="hl">单日净投放2090亿元</span>。跨年时点资金面持续呵护，配合中央经济工作会议"适度宽松"定调，流动性预期平稳。</div>
+  </div>
+  <div class="topic">
+    <div class="t">② 机器人产品标识码国标发布 · 主线政策背书</div>
+    <div class="d">市场监管总局（国家标准委）批准发布《机器人产品标识码》（GB/T 48541—2026）国家标准，2027年2月1日起实施。标准通过"一机一码"赋予机器人数字身份，实现个体精准识别、产品信息可查、质量责任可溯。<span class="hl">直接点燃当日机器人主线，首开股份4连板、批量零部件涨停。</span></div>
+  </div>
+  <div class="topic">
+    <div class="t">③ 中美芯片合作达成共识 · MATCH法案三度受阻</div>
+    <div class="d">两国元首会晤就中美关系深入交换意见，美方表态愿向中国出口更多芯片，双方同意在芯片领域开展合作、实现互利共赢，外部技术封锁短期压力缓和。但同日消息：12/15含MATCH法案的2027财年NDAA审议规则以212赞成、216反对未获通过，<span class="hl">一周内第三次受阻</span>——利好有反复，别一把梭。</div>
+  </div>
+  <div class="topic">
+    <div class="t">④ 全国产超节点发布 · 字节豆包Tokens暴增6倍</div>
+    <div class="d">据国家先进计算产业创新中心，新一代全国产超节点正式发布，单个机柜可集成192张算力卡、性能刷新纪录。字节跳动12月豆包日均Tokens调用量升至400万亿、同比增6倍，工作日活破1200万，火山引擎以45.1%份额居国内MaaS市场首位，大模型业务ARR超500亿元。中信建投称昇腾生态已跨过迁移适配、进入原生共建新周期。</div>
+  </div>
+  <div class="topic">
+    <div class="t">⑤ 2027财政政策"更加积极有效" · 10年国债利率创新低</div>
+    <div class="d">四大证券报头版：2027年我国将实施更加积极有效的财政政策，财政支出规模只增不减、筑牢债务风险底线。宏观端10年期国债收益率盘中再创新低后回落、稳定在1.50%。华泰证券提示：赚钱效应由科技向消费切换，但交易型资金持仓偏好尚未同步调整，科技回落制约杠杆资金加仓意愿。</div>
+  </div>
+  <div class="kw">关键结论：<span class="hl">今天的驱动力全是"内生的"——机器人国标、国产超节点、豆包数据、央行投放，不靠外围脸色</span>。中美芯片合作共识是短期利好，但MATCH法案三度受阻说明博弈还没完。<span class="up">中期盯两点：流动性宽松能否延续、赚钱效应从科技切消费后交易资金跟不跟。</span></div>
+  <div class="note">消息面经新华财经、每日经济新闻、东方财富、腾讯网、证券时报、大河财立方多源交叉验证✓。央行净投放、机器人国标、中美芯片合作均两源以上印证。</div>
+</div>
+
+<!-- 07 详细市场点评 -->
+<div class="card">
+  <h2><span class="no">07</span>详细市场点评</h2>
+  <p class="para"><span class="hl">【趋势】</span>沪指高开3627.66后一路回落收3616.04、跌0.17%，终结连阳；深成指、创业板、北证50翻红，成长小盘强于权重。三市成交1.36万亿、缩量503亿，量能温和但未爆发。指数仍在3600上方箱体震荡，权重（上证50-0.19%、沪深300-0.07%）拖累明显，方向尚未真正选出来。</p>
+  <p class="para"><span class="hl">【情绪】</span>上涨2726家、占比48.84%，涨停回升到50只、跌停24只，涨跌比明显优于前两日，赚钱效应扩散。但连板高度仅4板、2进3成功率约25%（推算）、炸板27只——<span class="down">情绪是"修复"而非"高潮"，接力资金仍谨慎</span>。普涨的表象下，是存量资金的快速轮动。</p>
+  <p class="para"><span class="hl">【主线】</span>科技多线开花：人形机器人（国标政策背书、连板梯队最完整）、消费电子（连走两日、端侧AI）、网络安全（量子催化新支线）、可控核聚变（题材轮动）。共同点是<span class="up">"科技成长内部的轮动扩散"</span>，副线是贵金属、动物保健的防御涨价。传媒、公用事业、大消费是明确失血方向。</p>
+  <p class="para"><span class="hl">【资金】</span>主力全天净流出18.52亿，但结构上极度集中：通信+36.40亿、电子+23.44亿两条线吸金近60亿，个股瑞芯微+16.20亿、东山精密+13.64亿断层领先；而传媒-15.49亿、电力设备-11.55亿、非银-9.18亿在失血。<span class="hl">钱没有大举增量进场，只是从消费和红利里抽出来集中砸向AI硬件——存量博弈的极致抱团。</span></p>
+  <p class="para"><span class="hl">【风险】</span>三个必须盯紧的点：一是缩量503亿，普涨的持续性需要量能配合，缩量普涨往往难持久；二是连板高度压到4板、2进3仅25%，高位接力亏钱效应仍在；三是中美芯片合作有反复（MATCH法案三度受阻）、科创板主力净流出18.41亿，芯片高位分歧未消。<span class="up">缩量+低连板+分歧，追高需克制。</span></p>
+</div>
+
+<!-- 08 持仓速览 -->
+<div class="card">
+  <h2><span class="no">08</span>持仓速览</h2>
+  <table>
+    <thead><tr><th>标的</th><th>现价</th><th>涨跌</th><th>信号</th></tr></thead>
+    <tbody>
+      <tr><td>上证50ETF(510050)</td><td>2.841</td><td class="down">-0.18%</td><td class="down">权重疲软</td></tr>
+      <tr><td>证券ETF(512880)</td><td>0.958</td><td class="down">-0.42%</td><td class="down">非银失血</td></tr>
+      <tr><td>创业板ETF(159915)</td><td>2.383</td><td class="up">+0.21%</td><td class="up">成长受益✓</td></tr>
+      <tr><td>金钼股份(601958)</td><td>16.19</td><td class="up">+2.40%</td><td class="up">钼/贵金属领涨✓</td></tr>
+      <tr><td>光云科技(688365)</td><td>12.25</td><td class="up">+0.16%</td><td class="sub">微反弹</td></tr>
+      <tr><td>振华新材(688707)</td><td>8.89</td><td class="down">-0.34%</td><td class="down">锂电偏弱</td></tr>
+      <tr><td>牧原股份(002714)</td><td>43.21</td><td class="down">-0.28%</td><td class="down">农业调整</td></tr>
+      <tr><td>润建股份(002929)</td><td>48.34</td><td class="up">+0.60%</td><td class="up">算力回暖</td></tr>
+    </tbody>
+  </table>
+  <div class="kw">大王持仓诊断：<span class="hl">4红4绿</span>。今天必须给<span class="hl">金钼股份记一功——+2.40%收16.19元</span>，踩中了贵金属/小金属领涨，是持仓里唯一的"主线肉"！润建股份+0.60%受国产超节点、算力回暖带动也不错。创业板ETF+0.21%喝到成长汤。但痛点没变：证券ETF被非银资金流出拖累-0.42%、上证50ETF随权重趴窝，<span class="up">机器人这条最强主线咱们还是没直接标的</span>。<span class="hl">金钼这波说明"守着自己看得懂的资源股"也能吃到肉，别老惦记追那些高位的科技连板。</span></div>
+  <div class="note">持仓行情源：腾讯自选股（时间戳 20261217 16:14），逐项核对收盘价与涨跌幅。持仓组合据用户档案8只标的列示。</div>
+</div>
+
+<!-- 09 明日策略 -->
+<div class="card">
+  <h2><span class="no">09</span>明日策略</h2>
+  <p class="para"><span class="hl">✅ 可关注：</span>①人形机器人——国标政策背书+连板梯队最完整，主线地位最硬，重点挖低位零部件补涨（减速器、轴承、执行器），别追4板高标；②消费电子——连走两日、端侧AI逻辑，跟踪持续性；③网络安全——量子催化的新支线，龙头二六三已太高，看低位跟随；④贵金属/钼等资源——避险+涨价，持仓金钼可继续持有观察。</p>
+  <p class="para"><span class="down">🚫 回避：</span>①传媒、公用事业等失血方向——主力净流出居前、防御抱团熄火，别去接飞刀；②大消费（调味品、乳品、渔业）——持续弱势；③高位连板接力——2进3成功率仅25%、最高板4板，追高风险极高；④纯题材核聚变——轮动支线、快进快出不宜恋战。</p>
+  <p class="para"><span class="hl">📊 仓位：</span>建议<span class="hl">中性偏谨慎（5成左右）</span>。缩量普涨是修复行情，持续性要打问号，量能不放大前不宜加仓追涨。持仓中金钼可持有、润建观察算力链延续性；证券ETF、上证50ETF等权重暂持等轮动，牧原短期观望。<span class="up">留足子弹，等方向真正选出来、等量能回来再说，别把反弹当反转。</span></p>
+  <div class="note">策略为主观研判，基于当日公开数据，不构成投资建议。市场有风险，决策需谨慎。</div>
+</div>
+
+<div class="quote">
+  <div class="q">"指数装死，个股开花——<br>大王不盯沪指那0.17%的绿，<br>只认机器人4连板的骨头、金钼2.4%的成色。<br>缩量普涨是修复，不是反攻。"</div>
+  <div class="sig">—— 大王 · 12/17 收评</div>
+</div>
+
+<div class="ft">
+  数据来源：腾讯自选股行情 · 新华财经 · 同花顺 · 每日经济新闻 · 证券时报数据宝 · 东方财富 · 腾讯网<br>
+  多源交叉验证 · 生成于 2026-12-17 · 仅供复盘参考，非投资建议
+</div>
+
+</div>
+</body>
+</html>
